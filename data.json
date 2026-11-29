@@ -1,6 +1,31 @@
 {
-  "updatedAt": "29.11.2026, 10:27:48",
+  "updatedAt": "29.11.2026, 14:27:10",
   "leads": [
+    {
+      "id": "lsa:4889362380:354355223",
+      "Musteri": "+436763770942",
+      "Telefon": "+436763770942",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Melk",
+      "Tarih": "29.11.2026 14:20",
+      "Mesaj": "Ich ziehe von Weiten am Schuss in den 23. Bezirk von Wien. Ich muss mein Gepäck transportieren, das Kartons, Koffer, Tragetaschen und einen Kinderwagen umfasst.",
+      "conversations": [
+        {
+          "id": "3419435528",
+          "date": "2026-11-29 14:20:20.824929",
+          "time": "14:20",
+          "text": "Ich ziehe von Weiten am Schuss in den 23. Bezirk von Wien. Ich muss mein Gepäck transportieren, das Kartons, Koffer, Tragetaschen und einen Kinderwagen umfasst."
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3419435528",
+      "telegramSent": true,
+      "googleLeadId": "354355223",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354355223",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:354593895",
       "Musteri": "+436766936333",
