@@ -1,6 +1,24 @@
 {
-  "updatedAt": "30.11.2026, 10:16:44",
+  "updatedAt": "30.11.2026, 10:31:49",
   "leads": [
+    {
+      "id": "lsa:4889362380:354736141",
+      "Musteri": "+43216721160",
+      "Telefon": "+43216721160",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Gemeinde Weiden am See",
+      "Tarih": "30.11.2026 10:24",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354736141",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354736141",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:354793167",
       "Musteri": "+436766451116",
@@ -17,7 +35,8 @@
       "googleLeadId": "354793167",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354793167",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354355223",
