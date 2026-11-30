@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.11.2026, 11:26:48",
+  "updatedAt": "30.11.2026, 11:46:47",
   "leads": [
+    {
+      "id": "lsa:4889362380:354426134",
+      "Musteri": "+4368110570572",
+      "Telefon": "+4368110570572",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Neusiedl am See",
+      "Tarih": "30.11.2026 11:40",
+      "Mesaj": "Jänner 2027 von Podersdorf nach Neisiedl am See",
+      "conversations": [
+        {
+          "id": "3419600159",
+          "date": "2026-11-30 11:40:24.923571",
+          "time": "11:40",
+          "text": "Jänner 2027 von Podersdorf nach Neisiedl am See"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3419600159",
+      "telegramSent": true,
+      "googleLeadId": "354426134",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354426134",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:354424106",
       "Musteri": "+4368120497506",
@@ -17,7 +42,8 @@
       "googleLeadId": "354424106",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354424106",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354424079",
@@ -42,7 +68,8 @@
       "googleLeadId": "354424079",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354424079",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354739066",
