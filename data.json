@@ -1,6 +1,32 @@
 {
-  "updatedAt": "30.11.2026, 10:31:49",
+  "updatedAt": "30.11.2026, 10:56:40",
   "leads": [
+    {
+      "id": "lsa:4889362380:354738088",
+      "Musteri": "Sena Kriemhild",
+      "Telefon": "+4367682537115",
+      "Telefon2": null,
+      "Hizmet": "local_move",
+      "Konum": "Melk",
+      "Tarih": "30.11.2026 10:50",
+      "Mesaj": "2 Kästen 196x91x38 2 Kästen 131x50x59 2 Kästen 102x167x38 1Bett 140x200 1 kl Tisch 4 Sessel 1 Kommode 1 2sitz couch 3tlg Vorzimmer von karlabtstr 13 nach dorfnertstr. 16 1Stoch mit Lift bitte um das Weihnachtliche angebot",
+      "conversations": [
+        {
+          "id": "3418668525",
+          "date": "2026-11-30 10:50:00.827409",
+          "time": "10:50",
+          "text": "2 Kästen 196x91x38 2 Kästen 131x50x59 2 Kästen 102x167x38 1Bett 140x200 1 kl Tisch 4 Sessel 1 Kommode 1 2sitz couch 3tlg Vorzimmer von karlabtstr 13 nach dorfnertstr. 16 1Stoch mit Lift bitte um das Weihnachtliche angebot"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3418668525",
+      "telegramSent": true,
+      "googleLeadId": "354738088",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354738088",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW",
+      "isMessageUpdate": true
+    },
     {
       "id": "lsa:4889362380:354736141",
       "Musteri": "+43216721160",
@@ -17,7 +43,8 @@
       "googleLeadId": "354736141",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354736141",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354793167",
