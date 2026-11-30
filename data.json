@@ -1,6 +1,49 @@
 {
-  "updatedAt": "30.11.2026, 11:11:41",
+  "updatedAt": "30.11.2026, 11:26:48",
   "leads": [
+    {
+      "id": "lsa:4889362380:354424106",
+      "Musteri": "+4368120497506",
+      "Telefon": "+4368120497506",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Burgenland",
+      "Tarih": "30.11.2026 11:20",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354424106",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354424106",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
+    {
+      "id": "lsa:4889362380:354424079",
+      "Musteri": "Jochen Hinterreither",
+      "Telefon": "+436704086446",
+      "Telefon2": null,
+      "Hizmet": "mover_other",
+      "Konum": "Wieselburg",
+      "Tarih": "30.11.2026 11:19",
+      "Mesaj": "Transport 2Stk Minibaggerlöffel, gesamt ~120kg, Abholung am 7.12.2026 von wien 1230 - nach wieselburg 3250",
+      "conversations": [
+        {
+          "id": "3419043430",
+          "date": "2026-11-30 11:19:54.929875",
+          "time": "11:19",
+          "text": "Transport 2Stk Minibaggerlöffel, gesamt ~120kg, Abholung am 7.12.2026 von wien 1230 - nach wieselburg 3250"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3419043430",
+      "telegramSent": true,
+      "googleLeadId": "354424079",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354424079",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:354739066",
       "Musteri": "+4369917018019",
