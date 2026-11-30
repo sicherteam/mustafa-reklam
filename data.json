@@ -1,6 +1,24 @@
 {
-  "updatedAt": "30.11.2026, 09:57:48",
+  "updatedAt": "30.11.2026, 10:16:44",
   "leads": [
+    {
+      "id": "lsa:4889362380:354793167",
+      "Musteri": "+436766451116",
+      "Telefon": "+436766451116",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Günselsdorf",
+      "Tarih": "30.11.2026 10:11",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354793167",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354793167",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:354355223",
       "Musteri": "+436763770942",
