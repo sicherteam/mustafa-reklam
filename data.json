@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.11.2026, 11:46:47",
+  "updatedAt": "30.11.2026, 19:07:33",
   "leads": [
+    {
+      "id": "lsa:4889362380:354857662",
+      "Musteri": "Kunde",
+      "Telefon": null,
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Mistelbach",
+      "Tarih": "30.11.2026 18:59",
+      "Mesaj": "Wohnung in 2193 Wilfersdorf, Kleinigkeiten bereits alles in Karton verpackt, ca 30 Karton, aber alle sehr leicht (hauptsächlich Küchen Sachen und Geschirr) zusätzlich folgende große Sachen: * TV breit 144cm brwit * Balkonmöbel * Griller * Couchtisch * Schreibtisch * Pflanzen * Stehlampe * Teppiche * Waschmaschine * Bett * Nachtische * Reifen * Fahrräder 2x * Lampe SZ, WZ, Esstisch * 3x Pax Von 2193 Wilfersdorf nach 2100 Korneuburg. Wilfersdorf ebenerdig Korneuburg - Aufzug vorhanden Am Donnerstag 03.12.2026 Fixpreis ?",
+      "conversations": [
+        {
+          "id": "3418884813",
+          "date": "2026-11-30 18:59:53.656812",
+          "time": "18:59",
+          "text": "Wohnung in 2193 Wilfersdorf, Kleinigkeiten bereits alles in Karton verpackt, ca 30 Karton, aber alle sehr leicht (hauptsächlich Küchen Sachen und Geschirr) zusätzlich folgende große Sachen: * TV breit 144cm brwit * Balkonmöbel * Griller * Couchtisch * Schreibtisch * Pflanzen * Stehlampe * Teppiche * Waschmaschine * Bett * Nachtische * Reifen * Fahrräder 2x * Lampe SZ, WZ, Esstisch * 3x Pax Von 2193 Wilfersdorf nach 2100 Korneuburg. Wilfersdorf ebenerdig Korneuburg - Aufzug vorhanden Am Donnerstag 03.12.2026 Fixpreis ?"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3418884813",
+      "telegramSent": true,
+      "googleLeadId": "354857662",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354857662",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:354426134",
       "Musteri": "+4368110570572",
@@ -24,7 +49,8 @@
       "googleLeadId": "354426134",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354426134",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354424106",
