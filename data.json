@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.11.2026, 23:19:35",
+  "updatedAt": "1.12.2026, 09:06:50",
   "leads": [
+    {
+      "id": "lsa:4889362380:354674063",
+      "Musteri": "Martin Ernst",
+      "Telefon": "+4369919208679",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Tulln an der Donau",
+      "Tarih": "01.12.2026 09:00",
+      "Mesaj": "Guten Tag. Ich bräuchte einenUmzug einer psychologischen Praxis innerhalb Tullns an einem Samstag. Bitte um Info Danke. Martin Ernst",
+      "conversations": [
+        {
+          "id": "3420031088",
+          "date": "2026-12-01 09:00:28.54946",
+          "time": "09:00",
+          "text": "Guten Tag. Ich bräuchte einenUmzug einer psychologischen Praxis innerhalb Tullns an einem Samstag. Bitte um Info Danke. Martin Ernst"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3420031088",
+      "telegramSent": true,
+      "googleLeadId": "354674063",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354674063",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:354857662",
       "Musteri": "Kunde",
