@@ -1,6 +1,24 @@
 {
-  "updatedAt": "1.12.2026, 09:06:50",
+  "updatedAt": "1.12.2026, 10:26:50",
   "leads": [
+    {
+      "id": "lsa:4889362380:354990655",
+      "Musteri": "+436764197971",
+      "Telefon": "+436764197971",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Baden",
+      "Tarih": "01.12.2026 10:16",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354990655",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/354990655",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:354674063",
       "Musteri": "Martin Ernst",
@@ -24,7 +42,8 @@
       "googleLeadId": "354674063",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354674063",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354857662",
