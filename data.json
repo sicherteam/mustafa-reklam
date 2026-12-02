@@ -1,6 +1,31 @@
 {
-  "updatedAt": "1.12.2026, 21:02:12",
+  "updatedAt": "2.12.2026, 06:41:53",
   "leads": [
+    {
+      "id": "lsa:4889362380:355283100",
+      "Musteri": "+436604415885",
+      "Telefon": "+436604415885",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "02.12.2026 06:35",
+      "Mesaj": "Guten morgen ich brauche für umzug auto und trage person wiewiel kostet für wien von 14 bezirk zu 15 bezirkt möbel bringen lg",
+      "conversations": [
+        {
+          "id": "3419869486",
+          "date": "2026-12-02 06:35:24.978861",
+          "time": "06:35",
+          "text": "Guten morgen ich brauche für umzug auto und trage person wiewiel kostet für wien von 14 bezirk zu 15 bezirkt möbel bringen lg"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3419869486",
+      "telegramSent": true,
+      "googleLeadId": "355283100",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355283100",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:355155265",
       "Musteri": "+436603513153",
@@ -24,7 +49,8 @@
       "googleLeadId": "355155265",
       "googleLeadResource": "customers/4889362380/localServicesLeads/355155265",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:354998851",
@@ -87,7 +113,7 @@
       "googleLeadId": "354674063",
       "googleLeadResource": "customers/4889362380/localServicesLeads/354674063",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW",
+      "leadStatus": "ACTIVE",
       "isMessageUpdate": false
     },
     {
