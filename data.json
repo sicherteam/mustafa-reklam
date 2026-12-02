@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2.12.2026, 14:31:49",
+  "updatedAt": "2.12.2026, 19:11:46",
   "leads": [
+    {
+      "id": "lsa:4889362380:355359274",
+      "Musteri": "+4368120509394",
+      "Telefon": "+4368120509394",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Krems an der Donau",
+      "Tarih": "02.12.2026 19:03",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355359274",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355359274",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:355307904",
       "Musteri": "+436641831824",
@@ -17,7 +35,8 @@
       "googleLeadId": "355307904",
       "googleLeadResource": "customers/4889362380/localServicesLeads/355307904",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:355283100",
