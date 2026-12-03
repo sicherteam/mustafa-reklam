@@ -1,6 +1,24 @@
 {
-  "updatedAt": "3.12.2026, 12:09:49",
+  "updatedAt": "3.12.2026, 15:17:29",
   "leads": [
+    {
+      "id": "lsa:4889362380:355508182",
+      "Musteri": "+436601223227",
+      "Telefon": "+436601223227",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Parndorf",
+      "Tarih": "03.12.2026 15:05",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355508182",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355508182",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:355359274",
       "Musteri": "+4368120509394",
