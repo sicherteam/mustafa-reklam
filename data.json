@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2.12.2026, 19:11:46",
+  "updatedAt": "3.12.2026, 12:09:49",
   "leads": [
     {
       "id": "lsa:4889362380:355359274",
@@ -17,7 +17,8 @@
       "googleLeadId": "355359274",
       "googleLeadResource": "customers/4889362380/localServicesLeads/355359274",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:355307904",
@@ -61,7 +62,7 @@
       "googleLeadId": "355283100",
       "googleLeadResource": "customers/4889362380/localServicesLeads/355283100",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW",
+      "leadStatus": "ACTIVE",
       "isMessageUpdate": false
     },
     {
