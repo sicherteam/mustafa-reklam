@@ -1,6 +1,24 @@
 {
-  "updatedAt": "4.12.2026, 08:24:59",
+  "updatedAt": "4.12.2026, 11:07:43",
   "leads": [
+    {
+      "id": "lsa:4889362380:355781364",
+      "Musteri": "+4369917229281",
+      "Telefon": "+4369917229281",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Neufeld an der Leitha",
+      "Tarih": "04.12.2026 11:02",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355781364",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355781364",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:355225862",
       "Musteri": "+4368181557175",
