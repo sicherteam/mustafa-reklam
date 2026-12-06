@@ -1,6 +1,24 @@
 {
-  "updatedAt": "6.12.2026, 03:47:22",
+  "updatedAt": "6.12.2026, 10:41:45",
   "leads": [
+    {
+      "id": "lsa:4889362380:356124495",
+      "Musteri": "+4367683949302",
+      "Telefon": "+4367683949302",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "-",
+      "Tarih": "06.12.2026 10:35",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "356124495",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/356124495",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:355964419",
       "Musteri": "+436601515255",
