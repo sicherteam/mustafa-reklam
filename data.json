@@ -1,6 +1,24 @@
 {
-  "updatedAt": "6.12.2026, 12:00:12",
+  "updatedAt": "6.12.2026, 18:36:44",
   "leads": [
+    {
+      "id": "lsa:4889362380:355757702",
+      "Musteri": "+436763254569",
+      "Telefon": "+436763254569",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "06.12.2026 18:31",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355757702",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355757702",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:356124495",
       "Musteri": "+4367683949302",
