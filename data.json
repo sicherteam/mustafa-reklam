@@ -1,6 +1,31 @@
 {
-  "updatedAt": "7.12.2026, 13:27:15",
+  "updatedAt": "7.12.2026, 16:02:29",
   "leads": [
+    {
+      "id": "lsa:4889362380:355866908",
+      "Musteri": "heide a",
+      "Telefon": "+4369910005218",
+      "Telefon2": null,
+      "Hizmet": "national_move",
+      "Konum": "Wien",
+      "Tarih": "07.12.2026 15:59",
+      "Mesaj": "Hallo, Holzkasten, Vollholz furniert, ca. 60-er Jahre, 120x180, nicht zerlegbar, von Serying nach 1040 Wien - 3. Stock ohne Lift, bitte um KV",
+      "conversations": [
+        {
+          "id": "3421539736",
+          "date": "2026-12-07 15:59:19.531971",
+          "time": "15:59",
+          "text": "Hallo, Holzkasten, Vollholz furniert, ca. 60-er Jahre, 120x180, nicht zerlegbar, von Serying nach 1040 Wien - 3. Stock ohne Lift, bitte um KV"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3421539736",
+      "telegramSent": true,
+      "googleLeadId": "355866908",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/355866908",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:356215953",
       "Musteri": "+436608389293",
@@ -17,7 +42,8 @@
       "googleLeadId": "356215953",
       "googleLeadResource": "customers/4889362380/localServicesLeads/356215953",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:355772348",
