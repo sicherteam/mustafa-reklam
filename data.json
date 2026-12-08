@@ -1,6 +1,24 @@
 {
-  "updatedAt": "8.12.2026, 09:44:23",
+  "updatedAt": "8.12.2026, 11:26:49",
   "leads": [
+    {
+      "id": "lsa:4889362380:356485218",
+      "Musteri": "+436644513624",
+      "Telefon": "+436644513624",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "08.12.2026 11:18",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "356485218",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/356485218",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:355866908",
       "Musteri": "heide a",
