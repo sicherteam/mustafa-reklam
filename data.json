@@ -1,6 +1,31 @@
 {
-  "updatedAt": "9.12.2026, 06:32:58",
+  "updatedAt": "9.12.2026, 07:41:47",
   "leads": [
+    {
+      "id": "lsa:4889362380:356323604",
+      "Musteri": "+436605195404",
+      "Telefon": "+436605195404",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Niederösterreich (3300)",
+      "Tarih": "09.12.2026 07:34",
+      "Mesaj": "Sehr geehrte Damen und Herren, ich möchte gerne ein kostenloses und unverbindliches Angebot für einen kleinen Umzug innerhalb von 3300 Amstetten einholen. Die Entfernung zwischen den beiden Wohnungen beträgt ca. 2 km. Folgende Möbel sollen transportiert werden: * 1 großer Kleiderschrank * 1 Bett * 1 TV-Bank Die gewünschten Leistungen umfassen den fachgerechten Abbau, den Transport sowie den anschließenden Aufbau der Möbel in der neuen Wohnung. Der Umzug sollte unbedingt vor dem 18. Jänner, idealerweise jedoch zum nächstmöglichen Termin, stattfinden. Vielen Dank im Voraus",
+      "conversations": [
+        {
+          "id": "3422827301",
+          "date": "2026-12-09 07:34:58.791637",
+          "time": "07:34",
+          "text": "Sehr geehrte Damen und Herren, ich möchte gerne ein kostenloses und unverbindliches Angebot für einen kleinen Umzug innerhalb von 3300 Amstetten einholen. Die Entfernung zwischen den beiden Wohnungen beträgt ca. 2 km. Folgende Möbel sollen transportiert werden: * 1 großer Kleiderschrank * 1 Bett * 1 TV-Bank Die gewünschten Leistungen umfassen den fachgerechten Abbau, den Transport sowie den anschließenden Aufbau der Möbel in der neuen Wohnung. Der Umzug sollte unbedingt vor dem 18. Jänner, idealerweise jedoch zum nächstmöglichen Termin, stattfinden. Vielen Dank im Voraus"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3422827301",
+      "telegramSent": true,
+      "googleLeadId": "356323604",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/356323604",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:356593255",
       "Musteri": "+436769378324",
