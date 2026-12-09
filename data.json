@@ -1,6 +1,24 @@
 {
-  "updatedAt": "9.12.2026, 11:16:41",
+  "updatedAt": "9.12.2026, 12:41:53",
   "leads": [
+    {
+      "id": "lsa:4889362380:356334605",
+      "Musteri": "+436641316013",
+      "Telefon": "+436641316013",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "-",
+      "Tarih": "09.12.2026 12:33",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "356334605",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/356334605",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:356330915",
       "Musteri": "+436767464701",
@@ -17,7 +35,8 @@
       "googleLeadId": "356330915",
       "googleLeadResource": "customers/4889362380/localServicesLeads/356330915",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:356323604",
