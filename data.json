@@ -1,6 +1,31 @@
 {
-  "updatedAt": "11.12.2026, 11:01:56",
+  "updatedAt": "11.12.2026, 12:21:33",
   "leads": [
+    {
+      "id": "lsa:4889362380:357058420",
+      "Musteri": "Kunde",
+      "Telefon": null,
+      "Telefon2": "0664 1254713",
+      "Hizmet": "moving_transportation",
+      "Konum": "-",
+      "Tarih": "11.12.2026 12:18",
+      "Mesaj": "Hallo, ich habe Möbel aus Traiskirchen nach Unterwaltersdorf zu übersiedeln. Bei Interesse meine Nr 0664 1254713 mfg Günther Szimolka",
+      "conversations": [
+        {
+          "id": "3422979187",
+          "date": "2026-12-11 12:18:38.116701",
+          "time": "12:18",
+          "text": "Hallo, ich habe Möbel aus Traiskirchen nach Unterwaltersdorf zu übersiedeln. Bei Interesse meine Nr 0664 1254713 mfg Günther Szimolka"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3422979187",
+      "telegramSent": true,
+      "googleLeadId": "357058420",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357058420",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:357054574",
       "Musteri": "+436602620657",
@@ -17,7 +42,8 @@
       "googleLeadId": "357054574",
       "googleLeadResource": "customers/4889362380/localServicesLeads/357054574",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:356337737",
