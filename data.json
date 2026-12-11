@@ -1,5 +1,5 @@
 {
-  "updatedAt": "11.12.2026, 12:21:33",
+  "updatedAt": "11.12.2026, 19:00:55",
   "leads": [
     {
       "id": "lsa:4889362380:357058420",
@@ -7,7 +7,7 @@
       "Telefon": null,
       "Telefon2": "0664 1254713",
       "Hizmet": "moving_transportation",
-      "Konum": "-",
+      "Konum": "Baden",
       "Tarih": "11.12.2026 12:18",
       "Mesaj": "Hallo, ich habe Möbel aus Traiskirchen nach Unterwaltersdorf zu übersiedeln. Bei Interesse meine Nr 0664 1254713 mfg Günther Szimolka",
       "conversations": [
@@ -24,7 +24,8 @@
       "googleLeadId": "357058420",
       "googleLeadResource": "customers/4889362380/localServicesLeads/357058420",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:357054574",
@@ -32,7 +33,7 @@
       "Telefon": "+436602620657",
       "Telefon2": null,
       "Hizmet": "xcat:service_area_business_mover",
-      "Konum": "-",
+      "Konum": "Mistelbach",
       "Tarih": "11.12.2026 10:52",
       "Mesaj": "-",
       "conversations": [],
