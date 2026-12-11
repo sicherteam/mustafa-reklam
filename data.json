@@ -1,6 +1,24 @@
 {
-  "updatedAt": "11.12.2026, 03:01:08",
+  "updatedAt": "11.12.2026, 11:01:56",
   "leads": [
+    {
+      "id": "lsa:4889362380:357054574",
+      "Musteri": "+436602620657",
+      "Telefon": "+436602620657",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "-",
+      "Tarih": "11.12.2026 10:52",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357054574",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357054574",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:356337737",
       "Musteri": "+436641512866",
