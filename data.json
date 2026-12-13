@@ -1,6 +1,24 @@
 {
-  "updatedAt": "13.12.2026, 15:59:05",
+  "updatedAt": "13.12.2026, 18:01:47",
   "leads": [
+    {
+      "id": "lsa:4889362380:357052964",
+      "Musteri": "+436643525236",
+      "Telefon": "+436643525236",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Berndorf",
+      "Tarih": "13.12.2026 17:51",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357052964",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357052964",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:357427545",
       "Musteri": "+436802426272",
