@@ -1,6 +1,24 @@
 {
-  "updatedAt": "13.12.2026, 02:27:45",
+  "updatedAt": "13.12.2026, 11:06:56",
   "leads": [
+    {
+      "id": "lsa:4889362380:357427545",
+      "Musteri": "+436802426272",
+      "Telefon": "+436802426272",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Waidhofen an der Thaya",
+      "Tarih": "13.12.2026 11:00",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357427545",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357427545",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:357323406",
       "Musteri": "+436607996955",
