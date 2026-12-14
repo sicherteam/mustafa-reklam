@@ -1,6 +1,24 @@
 {
-  "updatedAt": "14.12.2026, 08:31:47",
+  "updatedAt": "14.12.2026, 14:01:48",
   "leads": [
+    {
+      "id": "lsa:4889362380:357124340",
+      "Musteri": "+436647954775",
+      "Telefon": "+436647954775",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Oberwart",
+      "Tarih": "14.12.2026 13:53",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357124340",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357124340",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:357432559",
       "Musteri": "+4367762433542",
@@ -17,7 +35,8 @@
       "googleLeadId": "357432559",
       "googleLeadResource": "customers/4889362380/localServicesLeads/357432559",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:357107072",
