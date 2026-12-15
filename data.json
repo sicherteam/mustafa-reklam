@@ -1,6 +1,31 @@
 {
-  "updatedAt": "15.12.2026, 00:30:09",
+  "updatedAt": "15.12.2026, 15:11:46",
   "leads": [
+    {
+      "id": "lsa:4889362380:357385130",
+      "Musteri": "Kunde",
+      "Telefon": null,
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Eisenstadt",
+      "Tarih": "15.12.2026 15:08",
+      "Mesaj": "Liebes Team, ich bräuchte für 22.01. einen Umzugsdienst von Eisenstadt (Valentin Schnedl-Str. 13) nach 1210 Wien (Kainachgasse 19/8/8). Könnte jemand für eine Besichtigung vor Ort in Eisenstadt und einem anschließenden Preisvorschlag vorbeikommen, falls noch Kapazitäten vorhanden sind? Es ginge morgen tagsüber, diese Woche Donnerstag Abend oder Freitag tagsüber und Samstag ebenfalls tagsüber. Beste Grüße, Sonja Aichhorn",
+      "conversations": [
+        {
+          "id": "3424069663",
+          "date": "2026-12-15 15:08:29.644689",
+          "time": "15:08",
+          "text": "Liebes Team, ich bräuchte für 22.01. einen Umzugsdienst von Eisenstadt (Valentin Schnedl-Str. 13) nach 1210 Wien (Kainachgasse 19/8/8). Könnte jemand für eine Besichtigung vor Ort in Eisenstadt und einem anschließenden Preisvorschlag vorbeikommen, falls noch Kapazitäten vorhanden sind? Es ginge morgen tagsüber, diese Woche Donnerstag Abend oder Freitag tagsüber und Samstag ebenfalls tagsüber. Beste Grüße, Sonja Aichhorn"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3424069663",
+      "telegramSent": true,
+      "googleLeadId": "357385130",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357385130",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:357158885",
       "Musteri": "+436769667267",
