@@ -1,6 +1,24 @@
 {
-  "updatedAt": "15.12.2026, 15:11:46",
+  "updatedAt": "15.12.2026, 15:36:48",
   "leads": [
+    {
+      "id": "lsa:4889362380:357708916",
+      "Musteri": "+436645322053",
+      "Telefon": "+436645322053",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Neusiedl am See",
+      "Tarih": "15.12.2026 15:28",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357708916",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/357708916",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:357385130",
       "Musteri": "Kunde",
@@ -24,7 +42,8 @@
       "googleLeadId": "357385130",
       "googleLeadResource": "customers/4889362380/localServicesLeads/357385130",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:357158885",
