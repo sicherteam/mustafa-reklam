@@ -1,6 +1,24 @@
 {
-  "updatedAt": "17.12.2026, 14:52:17",
+  "updatedAt": "17.12.2026, 15:11:54",
   "leads": [
+    {
+      "id": "lsa:4889362380:358144533",
+      "Musteri": "+436765647256",
+      "Telefon": "+436765647256",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "17.12.2026 15:03",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358144533",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358144533",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:357773105",
       "Musteri": "+4368120931713",
