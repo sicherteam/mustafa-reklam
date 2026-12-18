@@ -1,6 +1,24 @@
 {
-  "updatedAt": "18.12.2026, 15:19:51",
+  "updatedAt": "18.12.2026, 17:52:39",
   "leads": [
+    {
+      "id": "lsa:4889362380:358028078",
+      "Musteri": "+436645115839",
+      "Telefon": "+436645115839",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Baden",
+      "Tarih": "18.12.2026 17:44",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358028078",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358028078",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:358295479",
       "Musteri": "+436642287706",
