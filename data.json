@@ -1,6 +1,24 @@
 {
-  "updatedAt": "18.12.2026, 08:29:10",
+  "updatedAt": "18.12.2026, 11:06:53",
   "leads": [
+    {
+      "id": "lsa:4889362380:358295479",
+      "Musteri": "+436642287706",
+      "Telefon": "+436642287706",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Vösendorf",
+      "Tarih": "18.12.2026 11:00",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358295479",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358295479",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358144533",
       "Musteri": "+436765647256",
