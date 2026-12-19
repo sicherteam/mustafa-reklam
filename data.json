@@ -1,6 +1,24 @@
 {
-  "updatedAt": "19.12.2026, 08:05:49",
+  "updatedAt": "19.12.2026, 13:21:46",
   "leads": [
+    {
+      "id": "lsa:4889362380:358505262",
+      "Musteri": "+436649193296",
+      "Telefon": "+436649193296",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Orth an der Donau",
+      "Tarih": "19.12.2026 13:19",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358505262",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358505262",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:358028078",
       "Musteri": "+436645115839",
