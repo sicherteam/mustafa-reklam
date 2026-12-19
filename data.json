@@ -1,6 +1,24 @@
 {
-  "updatedAt": "19.12.2026, 13:21:46",
+  "updatedAt": "19.12.2026, 14:07:14",
   "leads": [
+    {
+      "id": "lsa:4889362380:358156412",
+      "Musteri": "+436602226402",
+      "Telefon": "+436602226402",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "19.12.2026 13:58",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358156412",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358156412",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358505262",
       "Musteri": "+436649193296",
@@ -17,7 +35,8 @@
       "googleLeadId": "358505262",
       "googleLeadResource": "customers/4889362380/localServicesLeads/358505262",
       "leadType": "PHONE_CALL",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358028078",
