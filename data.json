@@ -1,6 +1,24 @@
 {
-  "updatedAt": "21.12.2026, 11:41:52",
+  "updatedAt": "21.12.2026, 12:11:49",
   "leads": [
+    {
+      "id": "lsa:4889362380:358345787",
+      "Musteri": "+436644105768",
+      "Telefon": "+436644105768",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Kaltenleutgeben",
+      "Tarih": "21.12.2026 11:57",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358345787",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358345787",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358673284",
       "Musteri": "+436602482403",
@@ -17,7 +35,8 @@
       "googleLeadId": "358673284",
       "googleLeadResource": "customers/4889362380/localServicesLeads/358673284",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358342523",
