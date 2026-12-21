@@ -1,6 +1,24 @@
 {
-  "updatedAt": "21.12.2026, 02:32:04",
+  "updatedAt": "21.12.2026, 08:26:55",
   "leads": [
+    {
+      "id": "lsa:4889362380:358692723",
+      "Musteri": "+436643001900",
+      "Telefon": "+436643001900",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Melk",
+      "Tarih": "21.12.2026 08:20",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358692723",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358692723",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358156412",
       "Musteri": "+436602226402",
