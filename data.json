@@ -1,6 +1,24 @@
 {
-  "updatedAt": "21.12.2026, 18:45:53",
+  "updatedAt": "21.12.2026, 18:57:21",
   "leads": [
+    {
+      "id": "lsa:4889362380:358442213",
+      "Musteri": "+436781262388",
+      "Telefon": "+436781262388",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Wien",
+      "Tarih": "21.12.2026 18:49",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358442213",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358442213",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358726968",
       "Musteri": "+436764233405",
