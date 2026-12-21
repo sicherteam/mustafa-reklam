@@ -1,6 +1,24 @@
 {
-  "updatedAt": "21.12.2026, 10:57:03",
+  "updatedAt": "21.12.2026, 11:41:52",
   "leads": [
+    {
+      "id": "lsa:4889362380:358673284",
+      "Musteri": "+436602482403",
+      "Telefon": "+436602482403",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "21.12.2026 11:34",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358673284",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358673284",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358342523",
       "Musteri": "+436601515255",
