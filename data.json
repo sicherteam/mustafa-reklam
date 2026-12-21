@@ -1,6 +1,42 @@
 {
-  "updatedAt": "21.12.2026, 12:26:55",
+  "updatedAt": "21.12.2026, 13:37:17",
   "leads": [
+    {
+      "id": "lsa:4889362380:358350935",
+      "Musteri": "+4368120214116",
+      "Telefon": "+4368120214116",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Guntramsdorf",
+      "Tarih": "21.12.2026 13:33",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358350935",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358350935",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
+    {
+      "id": "lsa:4889362380:358704261",
+      "Musteri": "+4368181152780",
+      "Telefon": "+4368181152780",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Guntramsdorf",
+      "Tarih": "21.12.2026 13:28",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358704261",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358704261",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358675756",
       "Musteri": "+436703081584",
@@ -24,7 +60,8 @@
       "googleLeadId": "358675756",
       "googleLeadResource": "customers/4889362380/localServicesLeads/358675756",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "DECLINED",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358345787",
