@@ -1,6 +1,31 @@
 {
-  "updatedAt": "21.12.2026, 12:11:49",
+  "updatedAt": "21.12.2026, 12:26:55",
   "leads": [
+    {
+      "id": "lsa:4889362380:358675756",
+      "Musteri": "+436703081584",
+      "Telefon": "+436703081584",
+      "Telefon2": "0670 308 1584",
+      "Hizmet": "moving_transportation",
+      "Konum": "Wien (1584)",
+      "Tarih": "21.12.2026 12:24",
+      "Mesaj": "Sehr geehrte Damen und Herren, ich benötige dringend einen Umzug von Salzburg nach Wien. Ich bitte Sie um einen zeitnahen Rückruf unter folgender Telefonnummer: 0670 308 1584. Vielen Dank im Voraus. Mit freundlichen Grüßen Martina",
+      "conversations": [
+        {
+          "id": "3426304301",
+          "date": "2026-12-21 12:24:53.483534",
+          "time": "12:24",
+          "text": "Sehr geehrte Damen und Herren, ich benötige dringend einen Umzug von Salzburg nach Wien. Ich bitte Sie um einen zeitnahen Rückruf unter folgender Telefonnummer: 0670 308 1584. Vielen Dank im Voraus. Mit freundlichen Grüßen Martina"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3426304301",
+      "telegramSent": true,
+      "googleLeadId": "358675756",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/358675756",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:358345787",
       "Musteri": "+436644105768",
@@ -17,7 +42,8 @@
       "googleLeadId": "358345787",
       "googleLeadResource": "customers/4889362380/localServicesLeads/358345787",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358673284",
