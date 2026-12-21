@@ -1,5 +1,5 @@
 {
-  "updatedAt": "21.12.2026, 15:46:47",
+  "updatedAt": "21.12.2026, 18:45:53",
   "leads": [
     {
       "id": "lsa:4889362380:358726968",
@@ -7,7 +7,7 @@
       "Telefon": "+436764233405",
       "Telefon2": null,
       "Hizmet": "xcat:service_area_business_mover",
-      "Konum": "-",
+      "Konum": "Wien",
       "Tarih": "21.12.2026 15:42",
       "Mesaj": "-",
       "conversations": [],
@@ -17,7 +17,8 @@
       "googleLeadId": "358726968",
       "googleLeadResource": "customers/4889362380/localServicesLeads/358726968",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358350935",
