@@ -1,6 +1,24 @@
 {
-  "updatedAt": "23.12.2026, 06:49:25",
+  "updatedAt": "23.12.2026, 08:42:11",
   "leads": [
+    {
+      "id": "lsa:4889362380:359061655",
+      "Musteri": "+436764821771",
+      "Telefon": "+436764821771",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Herzogenburg",
+      "Tarih": "23.12.2026 08:32",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359061655",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359061655",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:358560836",
       "Musteri": "+436506352040",
