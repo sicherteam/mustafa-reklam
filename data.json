@@ -1,6 +1,24 @@
 {
-  "updatedAt": "23.12.2026, 08:42:11",
+  "updatedAt": "23.12.2026, 11:51:55",
   "leads": [
+    {
+      "id": "lsa:4889362380:359088120",
+      "Musteri": "+436602857007",
+      "Telefon": "+436602857007",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Puchberg am Schneeberg",
+      "Tarih": "23.12.2026 11:44",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359088120",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359088120",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359061655",
       "Musteri": "+436764821771",
@@ -17,7 +35,8 @@
       "googleLeadId": "359061655",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359061655",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:358560836",
