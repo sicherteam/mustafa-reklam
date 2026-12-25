@@ -1,6 +1,24 @@
 {
-  "updatedAt": "25.12.2026, 10:36:47",
+  "updatedAt": "25.12.2026, 14:31:40",
   "leads": [
+    {
+      "id": "lsa:4889362380:359021144",
+      "Musteri": "+436763001800",
+      "Telefon": "+436763001800",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wiener Neustadt",
+      "Tarih": "25.12.2026 14:24",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359021144",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359021144",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359333070",
       "Musteri": "+436641333389",
