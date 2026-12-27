@@ -1,6 +1,31 @@
 {
-  "updatedAt": "27.12.2026, 10:21:46",
+  "updatedAt": "27.12.2026, 14:57:14",
   "leads": [
+    {
+      "id": "lsa:4889362380:359171225",
+      "Musteri": "+4366565750781",
+      "Telefon": "+4366565750781",
+      "Telefon2": null,
+      "Hizmet": "mover_other",
+      "Konum": "Gramatneusiedl",
+      "Tarih": "27.12.2026 14:51",
+      "Mesaj": "Hallo ich bräuchte jemanden der mir von Lanzendorf eine Sofa abholt und nach gramatneusiedl bringt für morgen was waren die Kosten bitte liebe Grüße",
+      "conversations": [
+        {
+          "id": "3426750834",
+          "date": "2026-12-27 14:51:14.114021",
+          "time": "14:51",
+          "text": "Hallo ich bräuchte jemanden der mir von Lanzendorf eine Sofa abholt und nach gramatneusiedl bringt für morgen was waren die Kosten bitte liebe Grüße"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3426750834",
+      "telegramSent": true,
+      "googleLeadId": "359171225",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359171225",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:359021144",
       "Musteri": "+436763001800",
