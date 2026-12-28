@@ -1,6 +1,31 @@
 {
-  "updatedAt": "28.12.2026, 01:54:52",
+  "updatedAt": "28.12.2026, 07:52:29",
   "leads": [
+    {
+      "id": "lsa:4889362380:359232818",
+      "Musteri": "Birgit",
+      "Telefon": "+436646624318",
+      "Telefon2": null,
+      "Hizmet": "local_move",
+      "Konum": "Korneuburg",
+      "Tarih": "28.12.2026 07:45",
+      "Mesaj": "Ich brauche eine Übersiedlung einer Essgruppe von Mistelbach nach Korneuburg (Stetten). Die Essgruppe beinhaltet einen Tisch (dieser hat 120kg) - eine Essgruppe (Bank die man in 2 Teile zerlegen kann) und 3 Stühle. Parkplatz ist bei beiden Orten vor der Türe. Müsste dann aber in ein Einfamilienhaus in den 1. Stock raufgetragen werden. Bitte können Sie mir einen Preisvorschlag machen? LG",
+      "conversations": [
+        {
+          "id": "3427783736",
+          "date": "2026-12-28 07:45:05.943356",
+          "time": "07:45",
+          "text": "Ich brauche eine Übersiedlung einer Essgruppe von Mistelbach nach Korneuburg (Stetten). Die Essgruppe beinhaltet einen Tisch (dieser hat 120kg) - eine Essgruppe (Bank die man in 2 Teile zerlegen kann) und 3 Stühle. Parkplatz ist bei beiden Orten vor der Türe. Müsste dann aber in ein Einfamilienhaus in den 1. Stock raufgetragen werden. Bitte können Sie mir einen Preisvorschlag machen? LG"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3427783736",
+      "telegramSent": true,
+      "googleLeadId": "359232818",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359232818",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:359171225",
       "Musteri": "+4366565750781",
