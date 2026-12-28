@@ -1,6 +1,24 @@
 {
-  "updatedAt": "28.12.2026, 08:55:10",
+  "updatedAt": "28.12.2026, 09:06:48",
   "leads": [
+    {
+      "id": "lsa:4889362380:359237282",
+      "Musteri": "+436645959655",
+      "Telefon": "+436645959655",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Wien",
+      "Tarih": "28.12.2026 08:59",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359237282",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359237282",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359232818",
       "Musteri": "Birgit",
