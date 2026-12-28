@@ -1,6 +1,24 @@
 {
-  "updatedAt": "28.12.2026, 13:32:21",
+  "updatedAt": "28.12.2026, 15:02:04",
   "leads": [
+    {
+      "id": "lsa:4889362380:359260763",
+      "Musteri": "+431343421773",
+      "Telefon": "+431343421773",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "28.12.2026 14:55",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359260763",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359260763",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359559568",
       "Musteri": "+436503992917",
@@ -17,7 +35,8 @@
       "googleLeadId": "359559568",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359559568",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359236823",
