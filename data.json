@@ -1,6 +1,24 @@
 {
-  "updatedAt": "28.12.2026, 09:21:51",
+  "updatedAt": "28.12.2026, 13:32:21",
   "leads": [
+    {
+      "id": "lsa:4889362380:359559568",
+      "Musteri": "+436503992917",
+      "Telefon": "+436503992917",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "28.12.2026 13:23",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359559568",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359559568",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359236823",
       "Musteri": "+436706056027",
@@ -17,7 +35,8 @@
       "googleLeadId": "359236823",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359236823",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359237282",
@@ -61,7 +80,7 @@
       "googleLeadId": "359232818",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359232818",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW",
+      "leadStatus": "ACTIVE",
       "isMessageUpdate": false
     },
     {
