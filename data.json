@@ -1,6 +1,42 @@
 {
-  "updatedAt": "29.12.2026, 10:36:44",
+  "updatedAt": "29.12.2026, 12:12:39",
   "leads": [
+    {
+      "id": "lsa:4889362380:359785393",
+      "Musteri": "+436646209749",
+      "Telefon": "+436646209749",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "-",
+      "Tarih": "29.12.2026 12:09",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359785393",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359785393",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
+    {
+      "id": "lsa:4889362380:359785132",
+      "Musteri": "+4369910873663",
+      "Telefon": "+4369910873663",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Wien",
+      "Tarih": "29.12.2026 12:04",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359785132",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359785132",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:359844843",
       "Musteri": "+4369919493163",
@@ -17,7 +53,8 @@
       "googleLeadId": "359844843",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359844843",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359260763",
