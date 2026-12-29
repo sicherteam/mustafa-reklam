@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29.12.2026, 12:12:39",
+  "updatedAt": "29.12.2026, 12:16:45",
   "leads": [
     {
       "id": "lsa:4889362380:359785393",
@@ -7,7 +7,7 @@
       "Telefon": "+436646209749",
       "Telefon2": null,
       "Hizmet": "xcat:service_area_business_mover",
-      "Konum": "-",
+      "Konum": "Mattersburg",
       "Tarih": "29.12.2026 12:09",
       "Mesaj": "-",
       "conversations": [],
@@ -17,7 +17,8 @@
       "googleLeadId": "359785393",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359785393",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359785132",
@@ -35,7 +36,8 @@
       "googleLeadId": "359785132",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359785132",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359844843",
