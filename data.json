@@ -1,6 +1,31 @@
 {
-  "updatedAt": "31.12.2026, 16:56:44",
+  "updatedAt": "31.12.2026, 19:32:29",
   "leads": [
+    {
+      "id": "lsa:4889362380:359949167",
+      "Musteri": "+4366475242755",
+      "Telefon": "+4366475242755",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Deutschkreutz",
+      "Tarih": "31.12.2026 19:25",
+      "Mesaj": "Hallo...bräuchte eine umzugsfirma von Möbel.. Von deutschkreutz nach horitschon ..am 14.jänner 2027... Riesiges Bett...Tisch.m mit asesdeln..Wohnzimmereckbank...Fernsehkasterl.. Lederbank gross..1 grosser Spiegel...4 Kastln...und ein Schwebeschrank zum zerlegen und wiederaufbau... Lg Alexandra",
+      "conversations": [
+        {
+          "id": "3428998013",
+          "date": "2026-12-31 19:25:04.596856",
+          "time": "19:25",
+          "text": "Hallo...bräuchte eine umzugsfirma von Möbel.. Von deutschkreutz nach horitschon ..am 14.jänner 2027... Riesiges Bett...Tisch.m mit asesdeln..Wohnzimmereckbank...Fernsehkasterl.. Lederbank gross..1 grosser Spiegel...4 Kastln...und ein Schwebeschrank zum zerlegen und wiederaufbau... Lg Alexandra"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3428998013",
+      "telegramSent": true,
+      "googleLeadId": "359949167",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/359949167",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:360271278",
       "Musteri": "+436646197191",
@@ -24,7 +49,8 @@
       "googleLeadId": "360271278",
       "googleLeadResource": "customers/4889362380/localServicesLeads/360271278",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:360004816",
