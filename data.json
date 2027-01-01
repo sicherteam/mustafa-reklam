@@ -1,5 +1,5 @@
 {
-  "updatedAt": "1.1.2027, 09:05:08",
+  "updatedAt": "1.1.2027, 14:01:57",
   "leads": [
     {
       "id": "lsa:4889362380:359949167",
@@ -60,7 +60,7 @@
       "Hizmet": "xcat:service_area_business_mover",
       "Konum": "Niederösterreich",
       "Tarih": "30.12.2026 13:04",
-      "Mesaj": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen.",
+      "Mesaj": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen.\n\nKönnten Sie bitte am 11.01.2027 um 09:30 Uhr in Niederösterreich eine komplette modelleisenbahnplatte +Zubehör abholen und dann in Weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport Auftrag bei meiner Bank an Sie überweisen?",
       "telegramSent": true,
       "googleLeadId": "360004816",
       "googleLeadResource": "customers/4889362380/localServicesLeads/360004816",
@@ -73,11 +73,17 @@
           "date": "2026-12-30 13:04:26.725193",
           "time": "13:04",
           "text": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen."
+        },
+        {
+          "id": "3428546512",
+          "date": "2027-01-01 13:57:30.138783",
+          "time": "13:57",
+          "text": "Könnten Sie bitte am 11.01.2027 um 09:30 Uhr in Niederösterreich eine komplette modelleisenbahnplatte +Zubehör abholen und dann in Weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport Auftrag bei meiner Bank an Sie überweisen?"
         }
       ],
-      "conversationCount": 1,
-      "lastConversationId": "3427682781",
-      "isMessageUpdate": false
+      "conversationCount": 2,
+      "lastConversationId": "3428546512",
+      "isMessageUpdate": true
     },
     {
       "id": "lsa:4889362380:359501663",
