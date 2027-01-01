@@ -1,5 +1,5 @@
 {
-  "updatedAt": "1.1.2027, 14:01:57",
+  "updatedAt": "1.1.2027, 17:38:55",
   "leads": [
     {
       "id": "lsa:4889362380:359949167",
@@ -65,7 +65,7 @@
       "googleLeadId": "360004816",
       "googleLeadResource": "customers/4889362380/localServicesLeads/360004816",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW",
+      "leadStatus": "ACTIVE",
       "Telefon2": null,
       "conversations": [
         {
@@ -83,7 +83,7 @@
       ],
       "conversationCount": 2,
       "lastConversationId": "3428546512",
-      "isMessageUpdate": true
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:359501663",
