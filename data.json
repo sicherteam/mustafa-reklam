@@ -1,6 +1,31 @@
 {
-  "updatedAt": "1.1.2027, 17:38:55",
+  "updatedAt": "1.1.2027, 22:52:02",
   "leads": [
+    {
+      "id": "lsa:4889362380:360386083",
+      "Musteri": "+436644649029",
+      "Telefon": "+436644649029",
+      "Telefon2": null,
+      "Hizmet": "local_move",
+      "Konum": "Wien",
+      "Tarih": "01.01.2027 22:48",
+      "Mesaj": "Guten Abend, Ich würde so schnell als möglich für eine 2,80 m Couch, 1 boxspringbett, 1 Stehlampe, 1 tv Board Unterstützung brauchen. Wäre das am Sonntag möglich? Mit der Bitte um baldige Rückmeldung! Ich benötige kein Auto, weil es von einem Haus zum anderen nur 300 m sind. Lift vorhanden und für die große Couch über das Treppenhaus im 2 Stock. Mit freundlichen Grüßen UPirich",
+      "conversations": [
+        {
+          "id": "3429233477",
+          "date": "2027-01-01 22:48:06.861999",
+          "time": "22:48",
+          "text": "Guten Abend, Ich würde so schnell als möglich für eine 2,80 m Couch, 1 boxspringbett, 1 Stehlampe, 1 tv Board Unterstützung brauchen. Wäre das am Sonntag möglich? Mit der Bitte um baldige Rückmeldung! Ich benötige kein Auto, weil es von einem Haus zum anderen nur 300 m sind. Lift vorhanden und für die große Couch über das Treppenhaus im 2 Stock. Mit freundlichen Grüßen UPirich"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3429233477",
+      "telegramSent": true,
+      "googleLeadId": "360386083",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/360386083",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:4889362380:359949167",
       "Musteri": "+4366475242755",
