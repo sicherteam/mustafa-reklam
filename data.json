@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2.1.2027, 11:06:32",
+  "updatedAt": "2.1.2027, 11:16:43",
   "leads": [
     {
       "id": "lsa:4889362380:360386083",
@@ -35,23 +35,29 @@
       "Hizmet": "moving_transportation",
       "Konum": "Deutschkreutz",
       "Tarih": "31.12.2026 19:25",
-      "Mesaj": "Hallo...bräuchte eine umzugsfirma von Möbel.. Von deutschkreutz nach horitschon ..am 14.jänner 2027... Riesiges Bett...Tisch.m mit asesdeln..Wohnzimmereckbank...Fernsehkasterl.. Lederbank gross..1 grosser Spiegel...4 Kastln...und ein Schwebeschrank zum zerlegen und wiederaufbau... Lg Alexandra",
+      "Mesaj": "Hallo...bräuchte eine umzugsfirma von Möbel.. Von deutschkreutz nach horitschon ..am 14.jänner 2027... Riesiges Bett...Tisch.m mit asesdeln..Wohnzimmereckbank...Fernsehkasterl.. Lederbank gross..1 grosser Spiegel...4 Kastln...und ein Schwebeschrank zum zerlegen und wiederaufbau... Lg Alexandra\n\nAUSZUG...VON ESTERHASZYGASSE 1/5/3 ...7301 DEUTSCHKREUTZ....\n\nUMZUG NACH 7312HORITSCHON KIRCHENGASSE 2\n\nGesendet von Outlook für Android <https://aka.ms/AAb9ysg>",
       "conversations": [
         {
           "id": "3428998013",
           "date": "2026-12-31 19:25:04.596856",
           "time": "19:25",
           "text": "Hallo...bräuchte eine umzugsfirma von Möbel.. Von deutschkreutz nach horitschon ..am 14.jänner 2027... Riesiges Bett...Tisch.m mit asesdeln..Wohnzimmereckbank...Fernsehkasterl.. Lederbank gross..1 grosser Spiegel...4 Kastln...und ein Schwebeschrank zum zerlegen und wiederaufbau... Lg Alexandra"
+        },
+        {
+          "id": "3429283844",
+          "date": "2027-01-02 11:10:22.566",
+          "time": "11:10",
+          "text": "AUSZUG...VON ESTERHASZYGASSE 1/5/3 ...7301 DEUTSCHKREUTZ....\n\nUMZUG NACH 7312HORITSCHON KIRCHENGASSE 2\n\nGesendet von Outlook für Android <https://aka.ms/AAb9ysg>"
         }
       ],
-      "conversationCount": 1,
-      "lastConversationId": "3428998013",
+      "conversationCount": 2,
+      "lastConversationId": "3429283844",
       "telegramSent": true,
       "googleLeadId": "359949167",
       "googleLeadResource": "customers/4889362380/localServicesLeads/359949167",
       "leadType": "MESSAGE",
       "leadStatus": "ACTIVE",
-      "isMessageUpdate": false
+      "isMessageUpdate": true
     },
     {
       "id": "lsa:4889362380:360271278",
