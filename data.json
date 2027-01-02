@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2.1.2027, 11:16:43",
+  "updatedAt": "2.1.2027, 15:21:52",
   "leads": [
+    {
+      "id": "lsa:4889362380:360144947",
+      "Musteri": "+4367764147364",
+      "Telefon": "+4367764147364",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Eisenstadt",
+      "Tarih": "02.01.2027 15:13",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "360144947",
+      "googleLeadResource": "customers/4889362380/localServicesLeads/360144947",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:4889362380:360386083",
       "Musteri": "+436644649029",
@@ -57,7 +75,7 @@
       "googleLeadResource": "customers/4889362380/localServicesLeads/359949167",
       "leadType": "MESSAGE",
       "leadStatus": "ACTIVE",
-      "isMessageUpdate": true
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:4889362380:360271278",
